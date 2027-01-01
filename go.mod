@@ -1,6 +1,6 @@
 module github.com/MDS-BD/ecr-mirror
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/alecthomas/kong v1.16.1
